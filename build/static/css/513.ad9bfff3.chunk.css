@@ -1,0 +1,1 @@
+div #keyboard-arrow-down-up{bottom:15%;color:#fff;cursor:pointer;left:50%;position:fixed;right:50%;transition:all .3s ease;z-index:3}div #keyboard-arrow-down-up:after{margin-top:20px;transition:all .3s ease}div #keyboard-arrow-down-up:hover{-webkit-transform:translateY(15px);transform:translateY(15px)}

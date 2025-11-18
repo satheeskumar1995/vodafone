@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/static/css/main.1311fd24.css",
+    "main.js": "/static/js/main.610637bd.js",
+    "static/css/513.ad9bfff3.chunk.css": "/static/css/513.ad9bfff3.chunk.css",
+    "static/js/513.613680ab.chunk.js": "/static/js/513.613680ab.chunk.js",
+    "static/css/422.bfe7c723.chunk.css": "/static/css/422.bfe7c723.chunk.css",
+    "static/js/422.698a2421.chunk.js": "/static/js/422.698a2421.chunk.js",
+    "static/css/861.3825771d.chunk.css": "/static/css/861.3825771d.chunk.css",
+    "static/js/861.82a9d398.chunk.js": "/static/js/861.82a9d398.chunk.js",
+    "static/js/27.eea309b3.chunk.js": "/static/js/27.eea309b3.chunk.js",
+    "static/js/115.67cd86ca.chunk.js": "/static/js/115.67cd86ca.chunk.js",
+    "static/media/image3.png": "/static/media/image3.ff5d9253d4ee63bd029d.png",
+    "static/media/image1.png": "/static/media/image1.7ae00de8797d2fd0272e.png",
+    "static/media/Rectangleimg.png": "/static/media/Rectangleimg.cb2d32db215baccd50b6.png",
+    "static/media/Metropolis-LightItalic.ttf": "/static/media/Metropolis-LightItalic.e8c39fab2ff4e65e7987.ttf",
+    "static/media/Metropolis-ExtraLight.ttf": "/static/media/Metropolis-ExtraLight.4dd9dd453ddec9f9e9b1.ttf",
+    "static/media/Metropolis-Light.ttf": "/static/media/Metropolis-Light.fe7e1847a33891262746.ttf",
+    "static/media/metropolis-latin-400-italic.woff": "/static/media/metropolis-latin-400-italic.0acb40fac92bd0b8f2d3.woff",
+    "static/media/metropolis-latin-400-normal.woff": "/static/media/metropolis-latin-400-normal.d6363f8209002f967c3d.woff",
+    "static/media/metropolis-latin-400-italic.woff2": "/static/media/metropolis-latin-400-italic.d5daf742611b86ea2649.woff2",
+    "static/media/metropolis-latin-400-normal.woff2": "/static/media/metropolis-latin-400-normal.c7106e4ab743a4136ded.woff2",
+    "static/media/Group.png": "/static/media/Group.70c44a9c305526980799.png",
+    "static/media/arrow.svg": "/static/media/arrow.5794b77619e64823f3b74de66bbccfa4.svg",
+    "index.html": "/index.html",
+    "static/media/arrow-up-right.svg": "/static/media/arrow-up-right.6e3847e224d82513dc8e62c255ad47a0.svg",
+    "static/media/Isolation_Mode.svg": "/static/media/Isolation_Mode.b210fe4256e1367f909a7b7dc44ce923.svg"
+  },
+  "entrypoints": [
+    "static/css/main.1311fd24.css",
+    "static/js/main.610637bd.js"
+  ]
+}
